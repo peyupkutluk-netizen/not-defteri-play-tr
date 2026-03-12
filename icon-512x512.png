@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gizlilik Politikası – NotDefteri</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, serif;
+      background: #0d0d14;
+      color: #e8e4dc;
+      line-height: 1.8;
+      padding: 0;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .logo span:first-child { font-size: 28px; }
+    .logo strong { font-size: 20px; color: #6366f1; letter-spacing: 2px; }
+    h1 {
+      font-size: 26px;
+      color: #6366f1;
+      margin-bottom: 8px;
+    }
+    .date {
+      font-size: 13px;
+      color: #555;
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 17px;
+      color: #c084fc;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #1e1e2e;
+    }
+    p {
+      font-size: 15px;
+      color: #aaa;
+      margin-bottom: 12px;
+    }
+    .highlight {
+      background: #1a1a26;
+      border-left: 4px solid #6366f1;
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      color: #e8e4dc;
+    }
+    .highlight strong { color: #6366f1; }
+    ul {
+      color: #aaa;
+      font-size: 15px;
+      padding-left: 22px;
+      margin-bottom: 12px;
+    }
+    li { margin-bottom: 6px; }
+    .contact {
+      background: #1a1a26;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-top: 40px;
+      border: 1px solid #252535;
+    }
+    .contact a { color: #6366f1; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #333;
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #1a1a26;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <span>📓</span>
+      <strong>NotDefteri</strong>
+    </div>
+
+    <h1>Gizlilik Politikası</h1>
+    <p class="date">Son güncelleme: Ocak 2025</p>
+
+    <div class="highlight">
+      <strong>Kısaca:</strong> NotDefteri uygulaması hiçbir kişisel verinizi toplamaz, sunucuya göndermez veya üçüncü taraflarla paylaşmaz. Tüm verileriniz yalnızca kendi cihazınızda saklanır.
+    </div>
+
+    <h2>1. Toplanan Bilgiler</h2>
+    <p>NotDefteri uygulaması <strong>hiçbir kişisel veri toplamamaktadır</strong>. Uygulama içinde oluşturduğunuz notlar, görevler, etkinlikler ve diğer içerikler yalnızca cihazınızın yerel deposunda (localStorage) saklanır.</p>
+    <p>Uygulama; isim, e-posta, telefon numarası, konum, cihaz kimliği veya herhangi bir kişisel tanımlayıcı bilgi toplamaz.</p>
+
+    <h2>2. Verilerin Saklanması</h2>
+    <p>Uygulamanın tüm verileri:</p>
+    <ul>
+      <li>Yalnızca cihazınızda saklanır</li>
+      <li>Herhangi bir sunucuya gönderilmez</li>
+      <li>Bulut sistemleriyle senkronize edilmez</li>
+      <li>Şifrelenmemiş olarak yerel depoda tutulur</li>
+    </ul>
+    <p>Uygulamayı cihazınızdan sildiğinizde tüm verileriniz de silinir. Bu nedenle düzenli yedek almanızı öneririz.</p>
+
+    <h2>3. İnternet Erişimi</h2>
+    <p>NotDefteri <strong>internet bağlantısı gerektirmez</strong> ve internet bağlantısı kullanmaz. Uygulama tamamen çevrimdışı çalışır.</p>
+
+    <h2>4. Üçüncü Taraf Hizmetler</h2>
+    <p>Uygulama hiçbir üçüncü taraf analitik, reklam veya takip hizmeti kullanmamaktadır. Google Analytics, Facebook SDK veya benzeri herhangi bir SDK entegrasyonu bulunmamaktadır.</p>
+
+    <h2>5. Çocukların Gizliliği</h2>
+    <p>NotDefteri herhangi bir yaş grubundan kullanıcıya yönelik olup 13 yaş altı çocuklardan bilerek veri toplamaz. Uygulama hiçbir veri toplamadığından bu konuda ek bir risk bulunmamaktadır.</p>
+
+    <h2>6. Veri Silme</h2>
+    <p>Verilerinizi silmek için:</p>
+    <ul>
+      <li>Uygulama içinden ilgili sekmelerde silme butonlarını kullanabilirsiniz</li>
+      <li>Cihazınızın tarayıcı/uygulama ayarlarından uygulama verilerini temizleyebilirsiniz</li>
+      <li>Uygulamayı cihazınızdan kaldırabilirsiniz</li>
+    </ul>
+
+    <h2>7. Değişiklikler</h2>
+    <p>Bu gizlilik politikası gerektiğinde güncellenebilir. Önemli değişlikler uygulama güncellemeleriyle birlikte duyurulacaktır.</p>
+
+    <h2>8. İletişim</h2>
+    <div class="contact">
+      <p>Gizlilik politikasıyla ilgili sorularınız için:</p>
+      <p><strong>E-posta:</strong> <a href="mailto:notdefteri.app@gmail.com">notdefteri.app@gmail.com</a></p>
+      <p style="font-size:13px; color:#555; margin-top:8px;">Mesajlarınıza en geç 3 iş günü içinde yanıt verilecektir.</p>
+    </div>
+
+    <footer>
+      &copy; 2025 NotDefteri · Tüm hakları saklıdır
+    </footer>
+  </div>
+</body>
+</html>
